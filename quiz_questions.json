@@ -1,0 +1,34 @@
+[
+  {
+    "type": "multiple-choice",
+    "reading": {
+      "text": "",
+      "image": null,
+      "audio": null
+    },
+    "question": {
+      "text": "أوجدي الناتج فيما يلي:&nbsp;<div>21x40</div>",
+      "image": null
+    },
+    "feedback": "",
+    "options": [
+      {
+        "text": "800",
+        "image": null
+      },
+      {
+        "text": "804",
+        "image": null
+      },
+      {
+        "text": "820",
+        "image": null
+      },
+      {
+        "text": "840",
+        "image": null
+      }
+    ],
+    "correct": 3
+  }
+]
